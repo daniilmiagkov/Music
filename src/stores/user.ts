@@ -2,15 +2,15 @@ import {defineStore} from 'pinia'
 import { ref, useId } from 'vue'
 
 export const useUserStore = defineStore('user', () => {
-  const userId = ref('u' + useId())
-  const userName = ref<null | string>(null)
+  const id = ref('u' + useId())
+  const name = ref<null | string>(null)
 
-  function setName(name: string) {
-    userName.value = name
+  function setName(_name: string) {
+    name.value = _name
   }
   return {
-    userId,
-    userName,
+    id,
+    name,
     setName
   }
 })
