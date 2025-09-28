@@ -9,9 +9,15 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "vue": "^3.5.21"
+    "firebase": "^12.3.0",
+    "pinia": "^3.0.3",
+    "tone": "^15.1.22",
+    "vue": "^3.5.21",
+    "vue-router": "4",
+    "webtorrent": "^2.8.4"
   },
   "devDependencies": {
+    "@types/webtorrent": "^0.110.1",
     "@vitejs/plugin-vue": "^6.0.1",
     "@vue/tsconfig": "^0.8.1",
     "typescript": "~5.8.3",
